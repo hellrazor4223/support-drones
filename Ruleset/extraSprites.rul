@@ -307,14 +307,14 @@ extraSprites:
 
 ##BEGIN PROJECTILES
   - type: Projectiles
-    width: 65
+    width: 66
     height: 6
     subX: 3
     subY: 3
     files:
       840: Resources/Units/Xcom/Drones/BulletSprite_DroneTaser.png
   - type: Projectiles
-    width: 65
+    width: 66
     height: 6
     subX: 3
     subY: 3

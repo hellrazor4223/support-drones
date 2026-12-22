@@ -69,6 +69,7 @@ CHANGELOG:
 Version 1.3
  - Fix Manufacture Errors
  - Fix Drone / Alloy Drone Death animation
+ - Fix Drone / Hoverdrone Taser Bulletsprite
 
 Version 1.2
  - Update mod for OXCE 8.20+
