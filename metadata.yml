@@ -1,5 +1,5 @@
 name: "Support Drones"
-version: "1.2"
+version: "1.3"
 description: "Adds a variety of tracked and hovering Support Drones towards your arsenal, with direct fire smoke, electroflares, motion scanners, taser, medikits. They have a small hitbox, good for Scout and Snipe tactics"
 author: "hellrazor, IvanDogovich, Ryskeliini"
 id: "support-drones"

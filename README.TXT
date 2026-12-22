@@ -1,12 +1,12 @@
-#Support Drones Mod v1.2 by hellrazor
+#Support Drones Mod v1.3 by hellrazor
 
 #Prerequisites:
 This mod requires at least:
-OXCE: OXCE v8.20 see: https://openxcom.org/forum/index.php/topic,5258.0.html
+OXCE: OXCE v8.71+ see: https://openxcom.org/forum/index.php/topic,5258.0.html
 or newer (Newer Versions can include changes, which requires the mod to be updated or patched)
 Please report all issues and bugs here: https://openxcom.org/forum/index.php/topic,4968.0.html
 
-README for Version 1.2:
+README for Version 1.3:
 
 ###########################
 #  Drone me up Scotty ;)  #
