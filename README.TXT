@@ -66,6 +66,8 @@ Partially Supported Languages (50%+):
 	Korean		KO (ko)
 
 CHANGELOG:
+Version 1.3
+ - Fix Manufacture Errors
 
 Version 1.2
  - Update mod for OXCE 8.20+
