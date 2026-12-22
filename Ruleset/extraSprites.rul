@@ -218,8 +218,8 @@ extraSprites:
 
 #BEGIN HOVERDRONE SCOUT SPRITE
   - type: HOVERDRONE_SCOUT.PCK
-    width: 512
-    height: 200
+    width: 256
+    height: 80
     subX: 32
     subY: 40
     files:
@@ -240,8 +240,8 @@ extraSprites:
 
 #BEGIN HOVERDRONE SCANNER SPRITE
   - type: HOVERDRONE_SCANNER.PCK
-    width: 512
-    height: 200
+    width: 256
+    height: 80
     subX: 32
     subY: 40
     files:
@@ -262,8 +262,8 @@ extraSprites:
 
 #BEGIN HOVERDRONE MEDIKIT SPRITE
   - type: HOVERDRONE_MEDIKIT.PCK
-    width: 512
-    height: 200
+    width: 256
+    height: 80
     subX: 32
     subY: 40
     files:
@@ -284,8 +284,8 @@ extraSprites:
 
 #BEGIN HOVERDRONE TASER SPRITE
   - type: HOVERDRONE_TASER.PCK
-    width: 512
-    height: 200
+    width: 256
+    height: 80
     subX: 32
     subY: 40
     files:
