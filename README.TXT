@@ -71,6 +71,7 @@ Version 1.3
  - Fix Drone / Alloy Drone Death animation
  - Fix Drone / Hoverdrone Taser Bulletsprite
  - Add Hoverdrone Floating Animation and Script
+ - Add HQ Sounds for Drones
 
 Version 1.2
  - Update mod for OXCE 8.20+

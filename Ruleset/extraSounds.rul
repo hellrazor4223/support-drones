@@ -1,7 +1,10 @@
 ###BEGIN EXTRASOUNDS
 extraSounds:
   - type: BATTLE.CAT
-    files:
+      14: Resources/Units/Sound_Move_Tank.wav #VANILLA OVERWRITE
+      23: Resources/Units/Sound_Death_Tank.wav #VANILLA OVERWRITE
+      77: Resources/Units/Sound_Move_HoverSmall_2.wav #Hoverdrones
+      82: Resources/Units/Xcom/Drones/Sound_Hit_DroneTaser.wav
       113: Resources/Units/Xcom/Drones/Sound_Shoot_DroneSmoke.wav
       114: Resources/Units/Xcom/Drones/Sound_Shoot_DroneTaser.wav
 ###END EXTRASOUNDS

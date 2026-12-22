@@ -173,7 +173,7 @@ units:
     floatHeight: 16
     value: 20
     deathSound: 23
-    moveSound: 40
+    moveSound: 77
     energyRecovery: 60
     builtInWeaponSets:
       -
@@ -190,7 +190,7 @@ units:
     floatHeight: 16
     value: 20
     deathSound: 23
-    moveSound: 40
+    moveSound: 77
     energyRecovery: 60
     builtInWeaponSets:
       -
@@ -207,7 +207,7 @@ units:
     floatHeight: 16
     value: 20
     deathSound: 23
-    moveSound: 40
+    moveSound: 77
     energyRecovery: 60
     builtInWeaponSets:
       -
@@ -224,7 +224,7 @@ units:
     floatHeight: 16
     value: 20
     deathSound: 23
-    moveSound: 40
+    moveSound: 77
     energyRecovery: 60
     builtInWeaponSets:
       -

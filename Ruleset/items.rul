@@ -220,7 +220,7 @@ items:
     size: 0.01
     costSell: 500
     weight: 1
-    hitSound: 54
+    hitSound: 82
     hitAnimation: 120
     hitAnimFrames: 5
     power: 40
@@ -445,7 +445,7 @@ items:
     size: 0.01
     costSell: 1000
     weight: 1
-    hitSound: 54
+    hitSound: 82
     hitAnimation: 120
     hitAnimFrames: 5
     power: 65
@@ -633,7 +633,7 @@ items:
     weight: 50
     bigSprite: 170
     bulletSprite: 29
-    hitSound: 54
+    hitSound: 82
     hitAnimation: 130
     hitAnimFrames: 5
     power: 90
