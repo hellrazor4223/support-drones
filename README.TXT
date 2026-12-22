@@ -70,6 +70,7 @@ Version 1.3
  - Fix Manufacture Errors
  - Fix Drone / Alloy Drone Death animation
  - Fix Drone / Hoverdrone Taser Bulletsprite
+ - Fix en-US / en-GB spelling errors
  - Add Hoverdrone Floating Animation and Script
  - Add HQ Sounds for Drones
 
