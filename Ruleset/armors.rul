@@ -31,6 +31,7 @@ armors:
     bleedImmune: true
     painImmune: true
     zombiImmune: true
+    deathFrames: 5
 #END DRONE SCOUT ARMOR
 
 #BEGIN DRONE SCANNER ARMOR
@@ -52,6 +53,7 @@ armors:
     bleedImmune: true
     painImmune: true
     zombiImmune: true
+    deathFrames: 5
 #END DRONE SCANNER ARMOR
 
 #BEGIN DRONE MEDIKIT ARMOR
@@ -73,6 +75,7 @@ armors:
     bleedImmune: true
     painImmune: true
     zombiImmune: true
+    deathFrames: 5
 #END DRONE MEDIKIT ARMOR
 
 #BEGIN DRONE TASER ARMOR
@@ -94,6 +97,7 @@ armors:
     bleedImmune: true
     painImmune: true
     zombiImmune: true
+    deathFrames: 5
 #END DRONE TASER ARMOR
 
 #BEGIN ALLOY DRONE SCOUT ARMOR
@@ -125,6 +129,7 @@ armors:
     bleedImmune: true
     painImmune: true
     zombiImmune: true
+    deathFrames: 5
 #END ALLOY DRONE SCOUT ARMOR
 
 #BEGIN ALLOY DRONE SCANNER ARMOR
@@ -146,6 +151,7 @@ armors:
     bleedImmune: true
     painImmune: true
     zombiImmune: true
+    deathFrames: 5
 #END ALLOY DRONE SCANNER ARMOR
 
 #BEGIN ALLOY DRONE MEDIKIT ARMOR
@@ -167,6 +173,7 @@ armors:
     bleedImmune: true
     painImmune: true
     zombiImmune: true
+    deathFrames: 5
 #END ALLOY DRONE MEDIKIT ARMOR
 
 #BEGIN ALLOY DRONE TASER ARMOR
@@ -188,6 +195,7 @@ armors:
     bleedImmune: true
     painImmune: true
     zombiImmune: true
+    deathFrames: 5
 #END ALLOY DRONE TASER ARMOR
 
 #BEGIN HOVERDRONE SCOUT ARMOR
