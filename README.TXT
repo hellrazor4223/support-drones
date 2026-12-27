@@ -58,12 +58,10 @@ Currently Supported Languages:
 	English		US (en-US)
 	English		UK (en-GB)
 	Japanese	JA (ja)
-
-Partially Supported Languages (50%+):
 	Russian		RU (ru)
 	Italien		IT (it)
 	German		DE (de)
-	Korean		KO (ko)
+	Czech		CS (CS)
 
 CHANGELOG:
 Version 1.3
@@ -71,8 +69,10 @@ Version 1.3
  - Fix Drone / Alloy Drone Death animation
  - Fix Drone / Hoverdrone Taser Bulletsprite
  - Fix en-US / en-GB spelling errors
+ - Add Missing Upgrade Topics for Drone/XXX -> Scout
  - Add Hoverdrone Floating Animation and Script
  - Add HQ Sounds for Drones
+ - Add IT and CS translation
 
 Version 1.2
  - Update mod for OXCE 8.20+

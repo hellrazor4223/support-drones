@@ -148,6 +148,20 @@ manufacture:
     producedItems:
       STR_DRONE_SCANNER: 1
     listOrder: 410
+  - name: STR_UPGRADE_DRONE_SCANNER_TO_SCOUT
+    category: STR_CAT_DRONE_UPGRADE
+    requires:
+      - STR_SUPPORT_DRONES
+      - STR_MOTION_SCANNER
+    space: 10
+    time: 300
+    cost: 55000
+    requiredItems:
+      STR_DRONE_SCANNER: 1
+    producedItems:
+      STR_DRONE_SCOUT: 1
+      STR_MOTION_SCANNER: 1
+    listOrder: 411
   - name: STR_UPGRADE_DRONE_SCANNER_TO_MEDIKIT
     category: STR_CAT_DRONE_UPGRADE
     requires:
@@ -163,7 +177,7 @@ manufacture:
     producedItems:
       STR_DRONE_MEDIKIT: 1
       STR_MOTION_SCANNER: 1
-    listOrder: 411
+    listOrder: 412
   - name: STR_UPGRADE_DRONE_SCANNER_TO_TASER
     category: STR_CAT_DRONE_UPGRADE
     requires:
@@ -179,7 +193,7 @@ manufacture:
     producedItems:
       STR_DRONE_TASER: 1
       STR_MOTION_SCANNER: 1
-    listOrder: 412
+    listOrder: 413
   - name: STR_UPGRADE_DRONE_SCANNER_TO_ALLOY_SCOUT
     category: STR_CAT_DRONE_UPGRADE
     requires:
@@ -195,7 +209,7 @@ manufacture:
     producedItems:
       STR_ALLOY_DRONE_SCOUT: 1
       STR_MOTION_SCANNER: 1
-    listOrder: 413
+    listOrder: 414
   - name: STR_UPGRADE_DRONE_SCANNER_TO_ALLOY_SCANNER
     category: STR_CAT_DRONE_UPGRADE
     requires:
@@ -210,7 +224,7 @@ manufacture:
       STR_DRONE_SCANNER: 1
     producedItems:
       STR_ALLOY_DRONE_SCANNER: 1
-    listOrder: 414
+    listOrder: 415
   - name: STR_UPGRADE_DRONE_SCANNER_TO_ALLOY_MEDIKIT
     category: STR_CAT_DRONE_UPGRADE
     requires:
@@ -228,7 +242,7 @@ manufacture:
     producedItems:
       STR_ALLOY_DRONE_MEDIKIT: 1
       STR_MOTION_SCANNER: 1
-    listOrder: 415
+    listOrder: 416
   - name: STR_UPGRADE_DRONE_SCANNER_TO_ALLOY_TASER
     category: STR_CAT_DRONE_UPGRADE
     requires:
@@ -246,7 +260,7 @@ manufacture:
     producedItems:
       STR_ALLOY_DRONE_TASER: 1
       STR_MOTION_SCANNER: 1
-    listOrder: 416
+    listOrder: 417
 #END DRONE SCANNER MANU
 
 #BEGIN DRONE MEDIKIT MANU
@@ -262,7 +276,7 @@ manufacture:
       STR_MEDI_KIT: 1
     producedItems:
       STR_DRONE_MEDIKIT: 1
-    listOrder: 417
+    listOrder: 418
   - name: STR_DRONE_MEDIKIT_REPAIR
     category: STR_CAT_DRONE_REPAIR
     requires:
@@ -275,7 +289,21 @@ manufacture:
       STR_DRONE_MEDIKIT_CORPSE: 1
     producedItems:
       STR_DRONE_MEDIKIT: 1
-    listOrder: 418
+    listOrder: 419
+  - name: STR_UPGRADE_DRONE_MEDIKIT_TO_SCOUT
+    category: STR_CAT_DRONE_UPGRADE
+    requires:
+      - STR_SUPPORT_DRONES
+      - STR_MEDI_KIT
+    space: 10
+    time: 300
+    cost: 55000
+    requiredItems:
+      STR_DRONE_MEDIKIT: 1
+    producedItems:
+      STR_DRONE_SCOUT: 1
+      STR_MEDI_KIT: 1
+    listOrder: 420
   - name: STR_UPGRADE_DRONE_MEDIKIT_TO_SCANNER
     category: STR_CAT_DRONE_UPGRADE
     requires:
@@ -291,7 +319,7 @@ manufacture:
     producedItems:
       STR_DRONE_SCANNER: 1
       STR_MEDI_KIT: 1
-    listOrder: 419
+    listOrder: 421
   - name: STR_UPGRADE_DRONE_MEDIKIT_TO_TASER
     category: STR_CAT_DRONE_UPGRADE
     requires:
@@ -307,7 +335,7 @@ manufacture:
     producedItems:
       STR_DRONE_TASER: 1
       STR_MEDI_KIT: 1
-    listOrder: 420
+    listOrder: 422
   - name: STR_UPGRADE_DRONE_MEDIKIT_TO_ALLOY_SCOUT
     category: STR_CAT_DRONE_UPGRADE
     requires:
@@ -323,7 +351,7 @@ manufacture:
     producedItems:
       STR_ALLOY_DRONE_SCOUT: 1
       STR_MEDI_KIT: 1
-    listOrder: 421
+    listOrder: 423
   - name: STR_UPGRADE_DRONE_MEDIKIT_TO_ALLOY_SCANNER
     category: STR_CAT_DRONE_UPGRADE
     requires:
@@ -341,7 +369,7 @@ manufacture:
     producedItems:
       STR_ALLOY_DRONE_SCANNER: 1
       STR_MEDI_KIT: 1
-    listOrder: 422
+    listOrder: 424
   - name: STR_UPGRADE_DRONE_MEDIKIT_TO_ALLOY_MEDIKIT
     category: STR_CAT_DRONE_UPGRADE
     requires:
@@ -357,7 +385,7 @@ manufacture:
       STR_DRONE_MEDIKIT: 1
     producedItems:
       STR_ALLOY_DRONE_MEDIKIT: 1
-    listOrder: 423
+    listOrder: 425
   - name: STR_UPGRADE_DRONE_MEDIKIT_TO_ALLOY_TASER
     category: STR_CAT_DRONE_UPGRADE
     requires:
@@ -375,7 +403,7 @@ manufacture:
     producedItems:
       STR_ALLOY_DRONE_TASER: 1
       STR_MEDI_KIT: 1
-    listOrder: 424
+    listOrder: 426
 #END DRONE MEDIKIT MANU
 
 #BEGIN DRONE TASER MANU
@@ -391,7 +419,7 @@ manufacture:
       STR_ELERIUM_115: 2
     producedItems:
       STR_DRONE_TASER: 1
-    listOrder: 425
+    listOrder: 427
   - name: STR_DRONE_TASER_REPAIR
     category: STR_CAT_DRONE_REPAIR
     requires:
@@ -405,7 +433,7 @@ manufacture:
       STR_ELERIUM_115: 1
     producedItems:
       STR_DRONE_TASER: 1
-    listOrder: 426
+    listOrder: 428
   - name: STR_DRONE_TASER_WEAPON_AMMO_X10
     category: STR_CAT_DRONE
     requires:
@@ -418,7 +446,7 @@ manufacture:
       STR_ELERIUM_115: 1
     producedItems:
         STR_DRONE_TASER_WEAPON_AMMO: 10
-    listOrder: 427
+    listOrder: 429
   - name: STR_UPGRADE_DRONE_TASER_TO_SCANNER
     category: STR_CAT_DRONE_UPGRADE
     requires:
@@ -434,7 +462,21 @@ manufacture:
     producedItems:
       STR_DRONE_SCANNER: 1
       STR_ELERIUM_115: 1
-    listOrder: 428
+    listOrder: 430
+  - name: STR_UPGRADE_DRONE_TASER_TO_SCOUT
+    category: STR_CAT_DRONE_UPGRADE
+    requires:
+      - STR_SUPPORT_DRONES
+      - STR_ELERIUM_115
+    space: 10
+    time: 300
+    cost: 55000
+    requiredItems:
+      STR_DRONE_TASER: 1
+    producedItems:
+      STR_DRONE_SCOUT: 1
+      STR_ELERIUM_115: 2
+    listOrder: 431
   - name: STR_UPGRADE_DRONE_TASER_TO_MEDIKIT
     category: STR_CAT_DRONE_UPGRADE
     requires:
@@ -450,7 +492,7 @@ manufacture:
     producedItems:
       STR_DRONE_MEDIKIT: 1
       STR_ELERIUM_115: 1
-    listOrder: 429
+    listOrder: 432
   - name: STR_UPGRADE_DRONE_TASER_TO_ALLOY_SCOUT
     category: STR_CAT_DRONE_UPGRADE
     requires:
@@ -466,7 +508,7 @@ manufacture:
     producedItems:
       STR_ALLOY_DRONE_SCOUT: 1
       STR_ELERIUM_115: 1
-    listOrder: 430
+    listOrder: 433
   - name: STR_UPGRADE_DRONE_TASER_TO_ALLOY_SCANNER
     category: STR_CAT_DRONE_UPGRADE
     requires:
@@ -484,7 +526,7 @@ manufacture:
     producedItems:
       STR_ALLOY_DRONE_SCANNER: 1
       STR_ELERIUM_115: 1
-    listOrder: 431
+    listOrder: 434
   - name: STR_UPGRADE_DRONE_TASER_TO_ALLOY_MEDIKIT
     category: STR_CAT_DRONE_UPGRADE
     requires:
@@ -502,7 +544,7 @@ manufacture:
     producedItems:
       STR_ALLOY_DRONE_MEDIKIT: 1
       STR_ELERIUM_115: 1
-    listOrder: 432
+    listOrder: 435
   - name: STR_UPGRADE_DRONE_TASER_TO_ALLOY_TASER
     category: STR_CAT_DRONE_UPGRADE
     requires:
@@ -518,7 +560,7 @@ manufacture:
       STR_DRONE_TASER: 1
     producedItems:
       STR_ALLOY_DRONE_TASER: 1
-    listOrder: 433
+    listOrder: 436
 #END DRONE TASER MANU
 ##END DRONE MANUS
 
